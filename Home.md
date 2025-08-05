@@ -100,7 +100,7 @@ O projeto segue uma **arquitetura em 6 camadas**:
 
 ## Contexto Acadêmico
 
-Este projeto foi desenvolvido como **Trabalho de Conclusão de Curso (TCC)** para a pós graduação em Testes Ágeis com foco em:
+Este projeto foi desenvolvido como **Trabalho de Conclusão de Curso (TCC)** para a pós-graduação em Testes Ágeis oferecido pelo Cesar School com foco em:
 - Aplicação prática de metodologias ágeis
 - Desenvolvimento de APIs REST modernas
 - Implementação de arquiteturas escaláveis
