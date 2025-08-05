@@ -19,8 +19,8 @@ A **Task Flow API** é uma solução completa para gestão de projetos ágeis ba
 
 ## 🚀 Início Rápido
 
-1. **[[https://github.com/mariduartea/api-gestao-projetos/wiki/2.-Configura%C3%A7%C3%A3o-do-ambiente-de-desenvolvimento](Configure o ambiente)]** - Instale Python, Poetry, Docker e outras ferramentas
-2. **[[https://github.com/mariduartea/api-gestao-projetos/wiki/3.-Inicializa%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o](Inicialize a aplicação)]** - Execute banco de dados e API
+1. **[https://github.com/mariduartea/api-gestao-projetos/wiki/2.-Configura%C3%A7%C3%A3o-do-ambiente-de-desenvolvimento](Configure o ambiente)]** - Instale Python, Poetry, Docker e outras ferramentas
+2. **[https://github.com/mariduartea/api-gestao-projetos/wiki/3.-Inicializa%C3%A7%C3%A3o-da-aplica%C3%A7%C3%A3o](Inicialize a aplicação)]** - Execute banco de dados e API
 3. **[Explore a API](https://github.com/mariduartea/api-gestao-projetos/wiki/1.-API-de-Gest%C3%A3o-de-Projetos-Scrum)** - Documentação completa dos endpoints
 4. **🌐 Acesse**: http://localhost:8000/docs para documentação interativa
 
